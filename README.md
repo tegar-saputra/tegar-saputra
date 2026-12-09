@@ -1,16 +1,24 @@
-## Hi there 👋
+<p align="center">
+  <img src="assets/profile-banner.svg" alt="Muhammad Tegar Saputra, UI/UX Designer" width="100%">
+</p>
 
-<!--
-**tegar-saputra/tegar-saputra** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<p align="center">UI/UX Designer | Pixel-perfect interfaces with purpose</p>
 
-Here are some ideas to get you started:
+<p align="center">
+  <a href="YOUR-PORTFOLIO-URL"><img src="https://img.shields.io/badge/Portfolio-1E88E5?style=flat-square" alt="Portfolio"></a>
+  <a href="mailto:YOUR-EMAIL"><img src="https://img.shields.io/badge/Email-EA4335?style=flat-square&logo=gmail&logoColor=white" alt="Email"></a>
+</p>
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Selected work
+
+- **[Case study 1 title]**: one line on the problem and the result. [link]
+- **[Case study 2 title]**: one line on the problem and the result. [link]
+- **[Prototype title]**: one line on what it does. [live demo]
+
+## Tools
+
+Figma, HTML, CSS, JavaScript, Python, C++, CorelDRAW
+
+## Location
+
+Kuningan, Indonesia
